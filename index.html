@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מערכת ניטור מחאות</title>
+<meta name="description" content="מפה ורשימה של מחאות מוכרזות בישראל ממקורות ציבוריים, עם קישור למקור לכל רשומה.">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>מערכת ניטור מחאות</h1>
+  <p class="sub">מחאות מוכרזות ממקורות ציבוריים בלבד · כל השעות שעון ישראל (Asia/Jerusalem)</p>
+  <p id="meta" class="meta">טוען נתונים…</p>
+  <p id="next" class="next"></p>
+</header>
+
+<section class="controls" aria-label="בקרות">
+  <label>יום
+    <select id="day"></select>
+  </label>
+  <label class="slider-label">שעה: <output id="hourOut">19:00</output>
+    <input id="hour" type="range" min="0" max="1440" step="15" value="1140">
+  </label>
+  <button id="play" type="button">▶ נגן</button>
+  <button id="now" type="button">עכשיו</button>
+  <label>חיפוש
+    <input id="search" type="search" placeholder="מקום, עיר, מארגן…">
+  </label>
+  <label>מצב
+    <select id="status">
+      <option value="">הכול</option>
+      <option value="announced">מוכרזת</option>
+      <option value="recurring">חוזרת</option>
+      <option value="documented">מתועדת</option>
+    </select>
+  </label>
+  <button id="csv" type="button">ייצוא CSV</button>
+</section>
+
+<main>
+  <div id="map" role="application" aria-label="מפת מוקדי מחאה"></div>
+  <aside>
+    <div id="detail" class="detail"><p class="muted">לחצו על נקודה במפה או על רשומה ברשימה לפרטים ומקור.</p></div>
+    <h2 id="listTitle">רשומות</h2>
+    <ul id="list" class="list"></ul>
+  </aside>
+</main>
+
+<footer>
+  <p>מקורות ציבוריים בלבד. לא מתפרסמים מספרי טלפון, כתובות בית מדויקות או קישורי הזמנה לקבוצות סגורות.
+  רשומה המסומנת <span class="badge unverified">לא מאומתת</span> נשמרת לשקיפות ואינה נספרת כאירוע קרוב.
+  מיקום המסומן „מוערך” הוא ברמת עיר/אזור בלבד.</p>
+  <p>נתונים: <a href="data/events.json">data/events.json</a> · קוד פתוח ברישיון MIT</p>
+</footer>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
