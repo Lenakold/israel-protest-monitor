@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-24T13:44:41+02:00",
+  "generated_at": "2026-12-24T19:30:09+02:00",
   "timezone": "Asia/Jerusalem",
   "source": "Public posters/posts only; sanitized export from מערכת ניטור מחאות (no phone numbers, no exact home addresses, no OCR raw text).",
   "counts": {
-    "total": 95,
+    "total": 96,
     "byDate": {
       "2026-12-20": 1,
       "2026-12-22": 1,
       "2026-12-23": 2,
-      "2026-12-24": 89,
-      "2026-12-26": 2
+      "2026-12-24": 91,
+      "2026-12-26": 1
     },
     "unverified": 1
   },
@@ -210,6 +210,28 @@
       "sourceUrl": "https://0404.co.il/article/1202260",
       "additionalSources": [],
       "note": "פוצל מרשומת המוקדים הרב־מוקדית של זו ארצנו (חדשות 04, 23.12). המקור נקב בנתניה בלי צומת מדויק, ולכן נקודת המפה היא במרכז העיר בלבד ומסומנת כמוערכת."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "19:00",
+      "timeLabel": "19:00",
+      "location": "צומת אור עקיבא, ליד קניון אורות",
+      "city": "אור עקיבא",
+      "organizer": "אם תרצו",
+      "status": "announced",
+      "confidence": "medium",
+      "verification": "verified",
+      "estimatedLocation": false,
+      "lat": 32.50077,
+      "lng": 34.92819,
+      "sourceUrl": "https://www.maariv.co.il/news/israel/article-1401940",
+      "additionalSources": [
+        {
+          "organizer": "אם תרצו",
+          "url": "https://www.walla.co.il/news/israel/383967530"
+        }
+      ],
+      "note": "תוקן ל־19:00: מעריב (עודכן 24.12 17:46) נקב בצומת אור עקיבא ליד קניון אורות ב־19:00. קודם נרשם 19:30 לפי וואלה/כיפה; קיימת אי־התאמה בין המקורות ולכן הביטחון בשעה בינוני."
     },
     {
       "date": "2026-12-24",
@@ -483,6 +505,23 @@
     },
     {
       "date": "2026-12-24",
+      "time": "19:00",
+      "timeLabel": "19:00",
+      "location": "שדרות ירושלים 99, צומת קפה ארומה, קריית ים",
+      "city": "קריית ים",
+      "organizer": "אם תרצו",
+      "status": "announced",
+      "confidence": "medium",
+      "verification": "verified",
+      "estimatedLocation": true,
+      "lat": 32.838,
+      "lng": 35.068,
+      "sourceUrl": "https://www.maariv.co.il/news/israel/article-1401940",
+      "additionalSources": [],
+      "note": "מעריב (עודכן 24.12 17:46) נקב בקריית ים, שדרות ירושלים 99 בצומת קפה ארומה מול מתחם סי, בשעה 19:00. מקור יחיד, ביטחון בינוני; נקודת המפה מוערכת באזור הצומת."
+    },
+    {
+      "date": "2026-12-24",
       "time": "19:30",
       "timeLabel": "19:30",
       "location": "אילת",
@@ -582,6 +621,23 @@
       "sourceUrl": "https://0404.co.il/yamin",
       "additionalSources": [],
       "note": "המקור נקב רק בשם היישוב בלי צומת מדויק; נקודת המפה היא מרכז היישוב והיא מוערכת (ביטחון בינוני-גבוה). מוקד אחד מ-46, פוצל לשורה נפרדת."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "19:30",
+      "timeLabel": "19:30",
+      "location": "יד לבנים, מגדל העמק",
+      "city": "מגדל העמק",
+      "organizer": "אם תרצו",
+      "status": "announced",
+      "confidence": "medium",
+      "verification": "verified",
+      "estimatedLocation": false,
+      "lat": 32.676947,
+      "lng": 35.241857,
+      "sourceUrl": "https://www.maariv.co.il/news/israel/article-1401940",
+      "additionalSources": [],
+      "note": "מעריב (עודכן 24.12 17:46) נקב במגדל העמק, יד לבנים, בשעה 19:30. מקור יחיד, ביטחון בינוני; נקודת המפה בבית יד לבנים."
     },
     {
       "date": "2026-12-24",
@@ -752,23 +808,6 @@
       "sourceUrl": "https://0404.co.il/yamin",
       "additionalSources": [],
       "note": "מוקד אחד מתוך 46 מוקדי אם תרצו ביום חמישי 24.12 בשעה 19:30; פוצל לשורה נפרדת. באותו ערב גם מוקד זו ארצנו בחורב ב-19:00."
-    },
-    {
-      "date": "2026-12-24",
-      "time": "19:30",
-      "timeLabel": "19:30",
-      "location": "צומת אור עקיבא",
-      "city": "אור עקיבא",
-      "organizer": "אם תרצו",
-      "status": "announced",
-      "confidence": "medium",
-      "verification": "verified",
-      "estimatedLocation": false,
-      "lat": 32.50077,
-      "lng": 34.92819,
-      "sourceUrl": "https://www.walla.co.il/news/israel/383967530",
-      "additionalSources": [],
-      "note": "וואלה נקבה בצומת אור עקיבא כחצי שעה אחרי 19:00 (כלומר 19:30) ב־24.12 וכיפה כללה אותו בגל 19:30; דיווח אחר נקב ב־19:00 למוקד זה, ולכן הביטחון בשעה בינוני. לא היה במערכת."
     },
     {
       "date": "2026-12-24",
@@ -1631,7 +1670,7 @@
       "timeLabel": "20:30",
       "location": "צומת קפלן פינת בגין",
       "city": "תל אביב",
-      "organizer": "תקומה / אם תרצו",
+      "organizer": "מארגני עצרת קפלן · תקומה / אם תרצו · פורום הגבורה · היערכות משטרה — ynet · היערכ",
       "status": "announced",
       "confidence": "high",
       "verification": "verified",
@@ -1639,30 +1678,25 @@
       "lat": 32.076,
       "lng": 34.79173,
       "sourceUrl": "https://www.inn.co.il/news/713895",
-      "additionalSources": [],
-      "note": "הפגנת מוצאי שבת 26.12 בשעה 20:30 בצומת קפלן-בגין, בהובלת תקומה ובשיתוף אם תרצו ופורום הגבורה לפי לוח ההפגנות הציבורי; הוצלב מול דיווחי רכבת ישראל על תגבור לקראת ההפגנה."
-    },
-    {
-      "date": "2026-12-26",
-      "time": "20:30",
-      "timeLabel": "20:30",
-      "location": "קפלן/בגין, תל אביב",
-      "city": "תל אביב",
-      "organizer": "מארגני עצרת קפלן · תקומה / אם תרצו",
-      "status": "announced",
-      "confidence": "high",
-      "verification": "verified",
-      "estimatedLocation": false,
-      "lat": 32.06375,
-      "lng": 34.77995,
-      "sourceUrl": "https://www.facebook.com/zohartz/posts/pfbid0BCAx8EqvUWbwgwoHfbdmTFxhP7M1su1zjveqUcgcv9NzeNbX9XRAf6eJFveThe5wl",
       "additionalSources": [
+        {
+          "organizer": "מארגני עצרת קפלן",
+          "url": "https://www.facebook.com/zohartz/posts/pfbid0BCAx8EqvUWbwgwoHfbdmTFxhP7M1su1zjveqUcgcv9NzeNbX9XRAf6eJFveThe5wl"
+        },
+        {
+          "organizer": "היערכות משטרה — ynet",
+          "url": "https://www.ynet.co.il/news/article/rjrtlf5wqx"
+        },
+        {
+          "organizer": "היערכות משטרה — כיפה",
+          "url": "https://www.kipa.co.il/חדשות/1239686-0/"
+        },
         {
           "organizer": "תקומה / אם תרצו",
           "url": "https://www.c14.co.il/article/2002609"
         }
       ],
-      "note": "עצרת מוצאי שבת, שבוע שלישי; מקורות מרובים. לפי סיכום הכרזה פתיחת שערים 19:30."
+      "note": "עצרת מוצאי שבת 26.12 בשעה 20:30 בצומת קפלן-בגין, שבוע שלישי; לפי סיכום הכרזה פתיחת שערים 19:30. בהובלת תקומה ובשיתוף אם תרצו ופורום הגבורה; הוצלב מול דיווחי רכבת ישראל על תגבור. היערכות משטרה (כיפה 24.12 16:35 ו־ynet): יותר מ־2,000 שוטרים, כ־250 בלשים סמויים, וסיירת סדרנים של המארגנים למניעת התנהגות קיצונית."
     }
   ]
 }
