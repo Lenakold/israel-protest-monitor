@@ -5,6 +5,10 @@ header,footer{padding:1rem 1.25rem}
 h1{margin:0 0 .25rem;font-size:1.6rem}
 .sub,.meta{color:var(--muted);margin:.15rem 0}
 .next{font-weight:600;color:var(--accent)}
+.week-strip{display:flex;flex-wrap:wrap;gap:.5rem;padding:.75rem 1.25rem;background:var(--card);border-top:1px solid var(--border)}
+.week-strip button{font:inherit;flex:1 1 6.5rem;padding:.5rem .4rem;border-radius:.6rem;border:1px solid var(--border);background:#101827;color:var(--text);cursor:pointer;text-align:center}
+.week-strip button.active{outline:2px solid var(--accent);font-weight:700}
+.week-strip .count{display:block;color:var(--muted);font-size:.8rem}
 .controls{display:flex;flex-wrap:wrap;gap:.75rem;align-items:end;padding:.75rem 1.25rem;background:var(--card);border-block:1px solid var(--border)}
 .controls label{display:flex;flex-direction:column;gap:.25rem;font-size:.85rem;color:var(--muted)}
 .controls input,.controls select,.controls button{font:inherit;padding:.4rem .6rem;border-radius:.5rem;border:1px solid var(--border);background:#101827;color:var(--text)}

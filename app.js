@@ -58,6 +58,25 @@ function showDetail(e) {
 }
 const key = (e) => `${e.date}|${e.timeLabel}|${e.location}`;
 
+const DAY_MS = 86400000;
+const parseDate = (d) => { const [y,m,dd] = d.split("-").map(Number); return Date.UTC(y, m-1, dd); };
+const fmtDate = (ms) => new Date(ms).toISOString().slice(0,10);
+const addDays = (d, n) => fmtDate(parseDate(d) + n*DAY_MS);
+let weekDays = [];
+function renderWeekStrip() {
+  const sel = $("day").value;
+  const names = ["ראשון","שני","שלישי","רביעי","חמישי","שישי","שבת"];
+  $("weekStrip").innerHTML = weekDays.map(d => {
+    const dt = new Date(parseDate(d));
+    const n = events.filter(e => e.date === d).length;
+    return `<button type="button" data-day="${d}" class="${d===sel?"active":""}" aria-pressed="${d===sel}">` +
+      `${names[dt.getUTCDay()]} ${dt.getUTCDate()}.${dt.getUTCMonth()+1}` +
+      `<span class="count">${n} מוקדים</span></button>`;
+  }).join("");
+  document.querySelectorAll("#weekStrip button").forEach(b =>
+    b.addEventListener("click", () => { $("day").value = b.dataset.day; render(); }));
+}
+
 function syncDayNav() {
   const sel = $("day"), i = sel.selectedIndex;
   $("prevDay").disabled = i <= 0;
@@ -72,7 +91,7 @@ function stepDay(delta) {
 }
 
 function render() {
-  syncDayNav();
+  syncDayNav(); renderWeekStrip();
   const at = +$("hour").value;
   $("hourOut").textContent = fmtHour(at);
   const rows = filtered();
@@ -93,7 +112,7 @@ function render() {
     `<li data-key="${esc(key(e))}" class="${e.verification === "unverified" ? "unverified" : ""}">
        <strong>${esc(e.timeLabel || "—")}</strong> ${esc(e.location)}${badges(e)}
        <br><span class="muted">${esc(e.city)} · ${esc(e.organizer)}</span></li>`).join("")
-    || '<li class="muted">אין רשומות ליום/סינון זה.</li>';
+    || '<li class="muted">אין מוקדים מאושרים ליום זה.</li>';
   document.querySelectorAll("#list li[data-key]").forEach(li =>
     li.addEventListener("click", () => {
       const e = rows.find(x => key(x) === li.dataset.key);
@@ -140,10 +159,18 @@ $("nextDay").addEventListener("click", () => stepDay(1));
 fetch("data/events.json", {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(doc => {
     events = doc.events;
-    const days = [...new Set(events.map(e => e.date))].sort();
+    const today = israelNow().date;
+    const dataDays = [...new Set(events.map(e => e.date))].sort();
+    // Always show the full week ahead (today through next Saturday / today+7),
+    // including empty days, and expand further if data has later dates.
+    const end = [addDays(today, 7), dataDays[dataDays.length-1] || today].sort().pop();
+    weekDays = [];
+    for (let d = today; d <= end; d = addDays(d, 1)) weekDays.push(d);
+    const start = [dataDays[0] || today, today].sort()[0];
+    const days = [];
+    for (let d = start; d <= end; d = addDays(d, 1)) days.push(d);
     $("day").innerHTML = days.map(d =>
       `<option value="${d}">${d} (${events.filter(e => e.date === d).length})</option>`).join("");
-    const today = israelNow().date;
     $("day").value = days.includes(today) ? today : (days.find(d => d > today) || days[days.length-1]);
     $("meta").textContent = `עודכן: ${doc.generated_at} · ${doc.counts.total} רשומות · ${doc.counts.unverified} לא מאומתת`;
     nextEvent(); render();
