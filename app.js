@@ -58,7 +58,21 @@ function showDetail(e) {
 }
 const key = (e) => `${e.date}|${e.timeLabel}|${e.location}`;
 
+function syncDayNav() {
+  const sel = $("day"), i = sel.selectedIndex;
+  $("prevDay").disabled = i <= 0;
+  $("nextDay").disabled = i < 0 || i >= sel.options.length - 1;
+}
+function stepDay(delta) {
+  const sel = $("day"), i = sel.selectedIndex + delta;
+  if (i < 0 || i >= sel.options.length) return;
+  sel.selectedIndex = i;
+  sel.value = sel.options[i].value;
+  render();
+}
+
 function render() {
+  syncDayNav();
   const at = +$("hour").value;
   $("hourOut").textContent = fmtHour(at);
   const rows = filtered();
@@ -118,8 +132,12 @@ $("now").addEventListener("click", () => {
   $("hour").value = now.mins; render();
 });
 ["day","hour","search","status"].forEach(id => $(id).addEventListener("input", render));
+$("prevDay").addEventListener("click", () => stepDay(-1));
+$("nextDay").addEventListener("click", () => stepDay(1));
 
-fetch("data/events.json").then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+// no-store: GitHub Pages serves events.json with max-age=600, so a plain
+// fetch can hide newly published future dates for up to 10 minutes.
+fetch("data/events.json", {cache: "no-store"}).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then(doc => {
     events = doc.events;
     const days = [...new Set(events.map(e => e.date))].sort();
