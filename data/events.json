@@ -1,18 +1,18 @@
 {
-  "generated_at": "2026-12-26T22:44:24+02:00",
+  "generated_at": "2026-12-27T09:40:49+02:00",
   "timezone": "Asia/Jerusalem",
   "source": "Public posters/posts only; sanitized export from מערכת ניטור מחאות (no phone numbers, no exact home addresses, no OCR raw text).",
   "counts": {
-    "total": 106,
+    "total": 110,
     "byDate": {
       "2026-12-20": 1,
       "2026-12-22": 1,
       "2026-12-23": 2,
       "2026-12-24": 91,
-      "2026-12-26": 9,
+      "2026-12-26": 13,
       "2026-12-27": 2
     },
-    "unverified": 3
+    "unverified": 7
   },
   "events": [
     {
@@ -1863,6 +1863,74 @@
         }
       ],
       "note": "עצרת מוצ״ש 26.12 20:30 קפלן-בגין, שבוע שלישי; פתיחת שערים 19:30 לפי כרזה. בהובלת תקומה עם אם תרצו ופורום הגבורה. משטרה: יותר מ־2,000 שוטרים, כ־250 בלשים סמויים, סיירת סדרנים. חסימות מ־17:30 בערך (ynet/כיפה 25.12): קפלן אבן גבירול–יגאל אלון ובגין החשמונאים–שאול המלך לשני הכיוונים; נמיר דרומה מז׳בוטינסקי; המסגר, לסקוב, לאונרדו דה וינצ׳י ודובנוב בקטעים; עליות מחלף השלום; בגין מרמת גן מפרשת דרכים; יגאל אלון–יצחק שדה/ערבי נחל לתושבים ככל האפשר; דילול באיילון לפי הערכת מצב. ישראל היום 24.12: מהשבוע הבא ההפגנה תעבור גם ליום חמישי (לא בהכרח במקום שבת); אין תאריך/שעה מאושרים לחמישי."
+    },
+    {
+      "date": "2026-12-26",
+      "time": null,
+      "timeLabel": "מוצאי שבת",
+      "location": "אילת",
+      "city": "אילת",
+      "organizer": "לא צוין במקור",
+      "status": "documented",
+      "confidence": "low",
+      "verification": "unverified",
+      "estimatedLocation": true,
+      "lat": 29.55694,
+      "lng": 34.95167,
+      "sourceUrl": "https://www.ynet.co.il/news/article/byhsg3ab7l",
+      "additionalSources": [],
+      "note": "תועד במוצאי שבת 26.12 ברמת עיר בלבד, בלי מוקד מדויק ובלי שעת התחלה במקור; נקודת מרכז עיר מוערכת (estimated), לא מאומת/ביטחון נמוך לגבי השעה והמיקום המדויק, מחוץ לציר השעות. דווח על שני עצורים במהלך המחאה."
+    },
+    {
+      "date": "2026-12-26",
+      "time": null,
+      "timeLabel": "מוצאי שבת",
+      "location": "גשר המיתרים",
+      "city": "ירושלים",
+      "organizer": "לא צוין במקור",
+      "status": "documented",
+      "confidence": "low",
+      "verification": "unverified",
+      "estimatedLocation": false,
+      "lat": 31.788923,
+      "lng": 35.199995,
+      "sourceUrl": "https://www.haaretz.co.il/news/politi/2026-12-27/ty-article/000001a2-b4c6-dba8-a5f6-bddee39a0000",
+      "additionalSources": [],
+      "note": "תועד בדיעבד במוצאי שבת 26.12; המקור אינו נותן שעת התחלה, לכן לא מאומת/ביטחון נמוך לגבי השעה ומחוץ לציר השעות. המיקום צוין במפורש במקור."
+    },
+    {
+      "date": "2026-12-26",
+      "time": null,
+      "timeLabel": "מוצאי שבת",
+      "location": "ירוחם",
+      "city": "ירוחם",
+      "organizer": "לא צוין במקור",
+      "status": "documented",
+      "confidence": "low",
+      "verification": "unverified",
+      "estimatedLocation": true,
+      "lat": 30.98861,
+      "lng": 34.92806,
+      "sourceUrl": "https://www.c14.co.il/article/2003243",
+      "additionalSources": [],
+      "note": "כ-100 מפגינים מול בית ח״כית בירוחם במוצאי שבת 26.12; נרשם ברמת עיר בלבד בלי כתובת, נקודת מרכז יישוב מוערכת (estimated). המקור אינו נותן שעת התחלה, לכן לא מאומת/ביטחון נמוך לגבי השעה ומחוץ לציר השעות."
+    },
+    {
+      "date": "2026-12-26",
+      "time": null,
+      "timeLabel": "מוצאי שבת",
+      "location": "צומת כרכור",
+      "city": "פרדס חנה-כרכור",
+      "organizer": "לא צוין במקור",
+      "status": "documented",
+      "confidence": "low",
+      "verification": "unverified",
+      "estimatedLocation": false,
+      "lat": 32.465146,
+      "lng": 34.993923,
+      "sourceUrl": "https://www.ynet.co.il/news/article/hyi00n9tzxx",
+      "additionalSources": [],
+      "note": "תועד במוצאי שבת 26.12, הצומת נחסם ונעצר חשוד; דיווח ynet פורסם 21:29 שעון ישראל אך זו שעת דיווח, לא שעת התחלה. לכן לא מאומת/ביטחון נמוך לגבי השעה ומחוץ לציר השעות."
     },
     {
       "date": "2026-12-26",
