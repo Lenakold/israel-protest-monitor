@@ -1,16 +1,17 @@
 {
-  "generated_at": "2026-12-27T09:40:49+02:00",
+  "generated_at": "2026-12-27T13:28:41+02:00",
   "timezone": "Asia/Jerusalem",
   "source": "Public posters/posts only; sanitized export from מערכת ניטור מחאות (no phone numbers, no exact home addresses, no OCR raw text).",
   "counts": {
-    "total": 110,
+    "total": 111,
     "byDate": {
       "2026-12-20": 1,
       "2026-12-22": 1,
       "2026-12-23": 2,
       "2026-12-24": 91,
       "2026-12-26": 13,
-      "2026-12-27": 2
+      "2026-12-27": 2,
+      "2026-12-29": 1
     },
     "unverified": 7
   },
@@ -1982,6 +1983,28 @@
       "sourceUrl": "https://www.facebook.com/groups/1399030750396112/permalink/4266579403641218/",
       "additionalSources": [],
       "note": "כרזה ציבורית בקבוצת פייסבוק מקומית (פורסמה 23.12): יום ראשון 27.12.2026 בשעה 19:00, ארומה קריית ים בצומת קפה ארומה מול מתחם סי. מקור יחיד, ביטחון בינוני; נקודת מפה מוערכת באזור הצומת, כבמוקד 24.12."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "19:00",
+      "timeLabel": "19:00",
+      "location": "כיכר הבימה, תל אביב — עצרת נגד אלימות וגזענות",
+      "city": "תל אביב",
+      "organizer": "עומדים ביחד, משנים כיוון וארגונים נוספים",
+      "status": "announced",
+      "confidence": "high",
+      "verification": "verified",
+      "estimatedLocation": false,
+      "lat": 32.0731,
+      "lng": 34.7795,
+      "sourceUrl": "https://www.newsru.co.il/israel/27dec2026/protest_104.html/amp/",
+      "additionalSources": [
+        {
+          "organizer": "משנים כיוון",
+          "url": "https://bsky.app/profile/changingdirectionisrael.com/post/3n5imvx37222g"
+        }
+      ],
+      "note": "עצרת נגד אלימות וגזענות (לא מחאה נגד הממשלה), של עומדים ביחד עם ארגונים נוספים, ביום שלישי 29.12 בשעה 19:00 בכיכר הבימה בתל אביב; נדחתה מ־24.12. שני מקורות בלתי תלויים נקבו באותו תאריך, שעה ומקום: NEWSru מהבוקר והכרזת משנים כיוון מ־25.12, ולכן ביטחון גבוה."
     }
   ]
 }
