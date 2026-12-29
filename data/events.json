@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28T19:37:55+02:00",
+  "generated_at": "2026-12-29T09:40:29+02:00",
   "timezone": "Asia/Jerusalem",
   "source": "Public posters/posts only; sanitized export from מערכת ניטור מחאות (no phone numbers, no exact home addresses, no OCR raw text).",
   "counts": {
-    "total": 113,
+    "total": 114,
     "byDate": {
       "2026-12-20": 1,
       "2026-12-22": 1,
@@ -12,7 +12,7 @@
       "2026-12-26": 13,
       "2026-12-27": 2,
       "2026-12-29": 1,
-      "2026-12-31": 1,
+      "2026-12-31": 2,
       "2027-01-02": 1
     },
     "unverified": 9
@@ -2024,6 +2024,23 @@
       "sourceUrl": "https://www.israelhayom.co.il/news/defense/article/22160006",
       "additionalSources": [],
       "note": "לא מאומת, ביטחון נמוך, מקור יחיד: ישראל היום (28.12, עודכן 18:03) מדווח על הודעה אנונימית הקוראת ל״יום שיבוש לאומי״ בחמישי 31.12 החל מ־09:00 בכביש 1, בכניסות לנתב״ג ובמוקדים נוספים ברחבי הארץ, בלי מוקד יחיד מדויק ולכן בלי נקודת מפה. ראשי מחאת הימין מבהירים שלא יזמו את המהלך, אינם מכירים אותו ואין להם קשר אליו. הכתבה מדגישה שהקשר למקרים קודמים עדיין לא הוכח והמידע אינו מאפשר לקבוע שההודעה קשורה לפעילות איראנית — קשר זר לא הוכח. נפרד מגל זו ארצנו בחמישי, שעדיין בלי רשימת מוקדים או שעות."
+    },
+    {
+      "date": "2026-12-31",
+      "time": "19:00",
+      "timeLabel": "19:00",
+      "location": "פארק שותפות ביחד",
+      "city": "ראש העין",
+      "organizer": "כולנו נגד השמאל הקיצוני",
+      "status": "announced",
+      "confidence": "medium",
+      "verification": "verified",
+      "estimatedLocation": false,
+      "lat": null,
+      "lng": null,
+      "sourceUrl": "https://www.facebook.com/ProIsraell/posts/pfbid0rXaKq61nfxDAsjhkaYuNavEPRJHRGcF529H5bKRsJ7MFjNyWSHhKizCFvU2zQjpzl",
+      "additionalSources": [],
+      "note": "הפגנה נגד האלימות המשטרתית. כרזה ציבורית אחת שפורסמה ב־28.12.2026; התאריך, השעה והמיקום צוינו במפורש בכרזה (יום חמישי 31.12 תואם ל־31.12.2026). ביטחון medium — מקור יחיד. לא אומתה נקודת מפה אמינה לפארק, לכן lat/lng ריקים."
     },
     {
       "date": "2027-01-02",
