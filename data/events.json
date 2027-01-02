@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:40:51+02:00",
+  "generated_at": "2027-01-02T09:39:50+02:00",
   "timezone": "Asia/Jerusalem",
   "source": "Public posters/posts only; sanitized export from מערכת ניטור מחאות (no phone numbers, no exact home addresses, no OCR raw text).",
   "counts": {
@@ -4211,6 +4211,10 @@
         {
           "organizer": "ערוץ 7",
           "url": "https://www.inn.co.il/news/714531"
+        },
+        {
+          "organizer": "תקומה",
+          "url": "https://www.okn.co.il/news/99406/"
         }
       ],
       "note": "שני מקורות מסכימים על מוצ״ש 2.1.27 ב־20:30 בצומת קפלן-בגין, תל אביב: מודעה ציבורית (28–29.12) וערוץ 7 (30.12), שמציין שהמהלך בהובלת תקומה; ביטחון גבוה. נפרד מהרשומה הלא־מאומתת בלי שעה לאותו מוקד ותאריך, שנשארת כמו שהיא. נקודת המפה היא מחלף קפלן (קפלן/דרך בגין)."
